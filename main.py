@@ -9,6 +9,7 @@ import os
 ENTRY = "Me, the Judge, and My Unpaid Intern (Also Me)"
 
 assert ENTRY.strip() and len(ENTRY) <= 140 and "\n" not in ENTRY
+# The joke is honest: the agent, the judge and the intern are all the same party.
 
 
 def main():
